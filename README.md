@@ -18,7 +18,7 @@ https://fanyu-meng.github.io/largeFiles/<路径>
 
 - `video-N.mp4`：第 N 个视频，按它在正文里出现的顺序编号。H.264 + AAC，画面最高 480p，音轨保留原始码率；原片本来就小的保持原样。
 - `video-N.webp`：这个视频的封面图，用作播放器的 `poster`。
-- `xiaohongshu.mp4`、`xiaohongshu.webp`：由这篇文章改编的小红书视频和它的封面，显示在网站文章标题下方。用个人网站仓库的 `scripts/publish-xhs-video.py` 生成，做法见那边的《小红书视频上站》。
+- `xiaohongshu.mp4`、`xiaohongshu.webp`（旧副本，新的放 acoustics-media-N）：由这篇文章改编的小红书视频和它的封面，显示在网站文章标题下方。用个人网站仓库的 `scripts/publish-xhs-video.py` 生成，做法见那边的《小红书视频上站》。
 
 地址形如：
 
@@ -45,4 +45,6 @@ https://fanyu-meng.github.io/largeFiles/acoustics-media/<作品ID>/video-N.mp4
 
 ## 容量
 
-GitHub Pages 每个站点的发布上限约 1 GB，本仓库和个人网站共用这一份：目前网站约 106 MB，本仓库约 540 MB。接近上限时，可以给本仓库单独开启 Pages（Settings → Pages → Deploy from a branch → `main` / root，会发布到同一个 `/largeFiles/` 地址，拥有自己的 1 GB），再从个人网站的部署工作流里去掉检出本仓库的那一步。
+GitHub Pages 每个站点上限 1 GB，本仓库和网站共用主站这一份（2026-12-28 约 676 MB）。
+
+标题视频（`xiaohongshu.mp4`）已改由单独的 Pages 站 [acoustics-media-1](https://github.com/fanyu-meng/acoustics-media-1)、[acoustics-media-2](https://github.com/fanyu-meng/acoustics-media-2) 提供，部署时不再带上本仓库里的旧副本。旧副本留着用于回退，新视频不要再放进本仓库。
